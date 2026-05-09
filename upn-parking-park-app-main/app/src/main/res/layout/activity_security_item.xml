@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="4dp"
+        app:cardUseCompatPadding="true">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?android:attr/selectableItemBackground"
+            android:padding="16dp">
+
+            <!-- Columna 1: Icono -->
+            <ImageView
+                android:id="@+id/imgCarIcon"
+                android:layout_width="52dp"
+                android:layout_height="40dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/autologo"/>
+
+            <!-- Columna 2: Etiquetas (Títulos) -->
+            <TextView
+                android:id="@+id/txtLabelBooking"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Reserva:"
+                android:textStyle="bold"
+                app:layout_constraintStart_toEndOf="@id/imgCarIcon"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/txtLabelPlate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Placa:"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@id/txtLabelBooking"
+                app:layout_constraintTop_toBottomOf="@id/txtLabelBooking" />
+
+            <TextView
+                android:id="@+id/txtLabelSede"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Sede:"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@id/txtLabelPlate"
+                app:layout_constraintTop_toBottomOf="@id/txtLabelPlate" />
+
+            <TextView
+                android:id="@+id/txtLabelStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Estado:"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="@id/txtLabelSede"
+                app:layout_constraintTop_toBottomOf="@id/txtLabelSede" />
+
+            <!-- Columna 3: Valores -->
+            <TextView
+                android:id="@+id/txtValueBooking"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtLabelBooking"
+                app:layout_constraintEnd_toStartOf="@id/btnSecuritySearch"
+                app:layout_constraintStart_toEndOf="@id/txtLabelBooking"
+                tools:text="RSV-00123" />
+
+            <TextView
+                android:id="@+id/txtNumberPlate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtLabelPlate"
+                app:layout_constraintEnd_toEndOf="@id/txtValueBooking"
+                app:layout_constraintStart_toStartOf="@id/txtValueBooking"
+                tools:text="ABC-123" />
+
+            <TextView
+                android:id="@+id/txtSedeName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtLabelSede"
+                app:layout_constraintEnd_toEndOf="@id/txtNumberPlate"
+                app:layout_constraintStart_toStartOf="@id/txtNumberPlate"
+                tools:text="UPN - Sede Breña" />
+
+            <TextView
+                android:id="@+id/txtValueStatus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtLabelStatus"
+                app:layout_constraintEnd_toEndOf="@id/txtSedeName"
+                app:layout_constraintStart_toStartOf="@id/txtSedeName"
+                tools:text="Pendiente" />
+
+            <!-- Columna 4: Botón -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSecuritySearch"
+                style="@style/Widget.Material3.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_view_validate"
+                android:textColor="@android:color/white"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:background="@drawable/btn_primary_gradient_cornerradius"
+                app:backgroundTint="@null"
+                app:cornerRadius="0dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

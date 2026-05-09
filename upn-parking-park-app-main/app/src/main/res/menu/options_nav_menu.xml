@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:title="@string/nave_home"
+        android:icon="@drawable/ico_btnnav_house_outline"
+        />
+
+    <item
+        android:id="@+id/nav_booking"
+        android:title="@string/nave_booking"
+        android:icon="@drawable/ico_btnnav_squareparking_outline"/>
+
+    <item
+        android:id="@+id/nav_history"
+        android:title="@string/nave_history"
+        android:icon="@drawable/ico_btnnav_clipboardclock_outline"/>
+
+    <item
+        android:id="@+id/nav_profile"
+        android:title="@string/nave_profile"
+        android:icon="@drawable/ico_btnnav_userround_outline"/>
+
+    <item
+        android:id="@+id/nav_security_history"
+        android:title="Validación"
+        android:icon="@drawable/ico_btnnav_ticketcheck_outline"/>
+</menu>

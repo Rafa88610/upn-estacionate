@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    //Colores- básicos
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="upn_color">#FF9800</color>
+    <color name="gray">#FF9E9E9E</color>"
+
+
+    //Colores- variables para el tema de la app
+    <color name="yellow100">#FFFAEB</color>
+    <color name="yellow200">#FFE388</color>
+    <color name="yellow300">#FFD04A</color>
+    <color name="yellow400">#FFB819</color>
+    <color name="yellow500">#F99807</color>
+    <color name="yellow600">#DD7102</color>
+    <color name="yellow700">#B74E06</color>
+    <color name="yellow800">#7A310D</color>
+    <color name="yellow900">#461802</color>
+
+    //Colores- para texto link
+    <color name="blueLink">#3073C0</color>
+
+
+</resources>

@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    android:background="#F0F0F0">
+
+    <!-- ================== HEADER ================== -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layoutHeading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/border_dashed_background"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imgHeaderIcon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/logotitutloapp" />
+
+        <!-- Using a chain for better alignment and distribution -->
+
+        <TextView
+            android:id="@+id/txtLabelHeaderBooking"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:text="N° de Reserva:"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/txtValueHeaderBooking"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toEndOf="@id/imgHeaderIcon"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.523" />
+
+        <TextView
+            android:id="@+id/txtValueHeaderBooking"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:textSize="20sp"
+            app:layout_constraintStart_toEndOf="@+id/txtLabelHeaderBooking"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBaseline_toBaselineOf="@id/txtLabelHeaderBooking"
+            tools:text="12345" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- ================== BODY CONTENT ================== -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="4dp">
+
+        <!-- A SINGLE, FLAT, AND EFFICIENT CONSTRAINTLAYOUT -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layoutBodyContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <!-- Guideline to create a perfectly aligned column for the values -->
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guideline_values_start"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.45" />
+
+            <!-- Row 1: Date -->
+            <ImageView
+                android:id="@+id/imgIconDate"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/calendardate" />
+
+            <TextView
+                android:id="@+id/txtLabelDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="Fecha de reserva:"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/imgIconDate"
+                app:layout_constraintStart_toEndOf="@id/imgIconDate"
+                app:layout_constraintTop_toTopOf="@id/imgIconDate"
+                app:layout_constraintEnd_toStartOf="@id/guideline_values_start"/>
+
+            <TextView
+                android:id="@+id/txtBookingDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtLabelDate"
+                app:layout_constraintStart_toEndOf="@id/guideline_values_start"
+                app:layout_constraintEnd_toEndOf="parent"
+                tools:text="25/10/2025" />
+
+            <!-- Row 2: Time -->
+            <ImageView
+                android:id="@+id/imgIconTime"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="20dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imgIconDate"
+                app:srcCompat="@drawable/calendartime" />
+
+            <TextView
+                android:id="@+id/txtLabelTime"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="Hora de la reserva:"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/imgIconTime"
+                app:layout_constraintStart_toEndOf="@id/imgIconTime"
+                app:layout_constraintTop_toTopOf="@id/imgIconTime"
+                app:layout_constraintEnd_toStartOf="@id/guideline_values_start"/>
+
+            <TextView
+                android:id="@+id/txtBookingTime"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtLabelTime"
+                app:layout_constraintStart_toEndOf="@id/guideline_values_start"
+                app:layout_constraintEnd_toEndOf="parent"
+                tools:text="05:30 PM" />
+
+            <!-- Row 3: Floor -->
+            <ImageView
+                android:id="@+id/imgIconFloor"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="20dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imgIconTime"
+                app:srcCompat="@drawable/ubication" />
+
+            <TextView
+                android:id="@+id/txtLabelFloor"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="N° de Piso:"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/imgIconFloor"
+                app:layout_constraintStart_toEndOf="@id/imgIconFloor"
+                app:layout_constraintTop_toTopOf="@id/imgIconFloor"
+                app:layout_constraintEnd_toStartOf="@id/guideline_values_start"/>
+
+            <TextView
+                android:id="@+id/txtParkingFloor"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtLabelFloor"
+                app:layout_constraintStart_toEndOf="@id/guideline_values_start"
+                app:layout_constraintEnd_toEndOf="parent"
+                tools:text="Piso 01-A" />
+
+            <!-- Row 4: Parking Lot -->
+            <ImageView
+                android:id="@+id/imgIconParkingLot"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="20dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imgIconFloor"
+                app:srcCompat="@drawable/ubication"/>
+
+            <TextView
+                android:id="@+id/txtLabelParkingLot"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="N° de Ubicación:"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/imgIconParkingLot"
+                app:layout_constraintStart_toEndOf="@id/imgIconParkingLot"
+                app:layout_constraintTop_toTopOf="@id/imgIconParkingLot"
+                app:layout_constraintEnd_toStartOf="@id/guideline_values_start"/>
+
+            <TextView
+                android:id="@+id/txtParkingUbication"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtLabelParkingLot"
+                app:layout_constraintStart_toEndOf="@id/guideline_values_start"
+                app:layout_constraintEnd_toEndOf="parent"
+                tools:text="04A" />
+
+            <!-- Row 5: Sede -->
+            <ImageView
+                android:id="@+id/imgIconSede"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="20dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imgIconParkingLot"
+                app:srcCompat="@drawable/uni" />
+
+            <TextView
+                android:id="@+id/txtLabelSede"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="Sede:"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/imgIconSede"
+                app:layout_constraintStart_toEndOf="@id/imgIconSede"
+                app:layout_constraintTop_toTopOf="@id/imgIconSede"
+                app:layout_constraintEnd_toStartOf="@id/guideline_values_start"/>
+
+            <TextView
+                android:id="@+id/txtSedeName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtLabelSede"
+                app:layout_constraintStart_toEndOf="@id/guideline_values_start"
+                app:layout_constraintEnd_toEndOf="parent"
+                tools:text="Breña" />
+
+            <!-- Row 6: Plate -->
+            <ImageView
+                android:id="@+id/imgIconPlate"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="16dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imgIconSede"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:srcCompat="@drawable/appcar" />
+
+            <TextView
+                android:id="@+id/txtLabelPlate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="N° de placa:"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@id/imgIconPlate"
+                app:layout_constraintStart_toEndOf="@id/imgIconPlate"
+                app:layout_constraintTop_toTopOf="@id/imgIconPlate"
+                app:layout_constraintEnd_toStartOf="@id/guideline_values_start"/>
+
+            <TextView
+                android:id="@+id/txtNumberPlate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBaseline_toBaselineOf="@id/txtLabelPlate"
+                app:layout_constraintStart_toEndOf="@id/guideline_values_start"
+                app:layout_constraintEnd_toEndOf="parent"
+                tools:text="ABC-123" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- ================== BUTTONS ================== -->
+    <!-- Using a Space to push the buttons to the bottom if there's extra room -->
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAgreeBooking"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="8dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:text="@string/btn_agree_booking"
+        android:background="@drawable/btn_primary_gradient_cornerradius"
+        app:backgroundTint="@null" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRefuseBooking"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:text="@string/btn_refuse_booking"
+        android:textColor="#FF9800"
+        app:strokeColor="#FF9800"
+        app:cornerRadius="12dp"/>
+
+</LinearLayout>

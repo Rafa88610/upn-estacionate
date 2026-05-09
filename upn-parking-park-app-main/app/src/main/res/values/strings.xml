@@ -1,0 +1,41 @@
+<resources>
+    <string name="text_size_btn">15dp</string>
+
+    <string name="app_name">AparcaUPN</string>
+    <string name="parking_spot_info">Piso %1$s - Plaza %2$s</string>
+    <string name="reserve_isAvailable">Reservar</string>
+    <string name="select_floor">Seleccionar piso</string>
+    <string name="reservations_of_the_day">Reservas del día:</string>
+    <string name="main_title_validate">Validación de Reserva</string>
+    <string name="reserve_not_available">No disponible</string>
+    <string name="logo_upn">Logo UPN</string>
+    <string name="main_title_history">Reservas realizadas</string>
+    <string name="nave_home">Inicio</string>
+    <string name="nave_booking">Reservar</string>
+    <string name="nave_history">Historial</string>
+    <string name="nave_profile">Perfil</string>
+
+    <string name="main_title_dialog">Registro de Reserva</string>
+    <string name="result_booking">Registro de Reserva</string>
+    <string name="placeholder_search_history">Ingresar busqueda...</string>
+    <string name="filter_by_date">Filtrar por fecha</string>
+    <string name="btn_accept">Aceptar</string>
+    <string name="btn_refuse">Cancelar</string>
+    <string name="btn_agree_booking">Confirmar ingreso</string>
+    <string name="btn_refuse_booking">Confirmar salida</string>
+    <string name="message_success_security_inside">Ingreso validado. Bienvenido.</string>
+    <string name="message_success_security_outside">Gracias por su visita. Hasta luego.</string>
+    <string name="btn_download">Exportar</string>
+    <string name="btn_view_validate">Validar</string>
+    <string name="btn_selected_date">Fecha</string>
+    <string name="btn_selected_time">Hora</string>
+
+    <string name="message_success">Reserva realizada con éxito!</string>
+    <string name="message_error_datetime">La fecha y hora seleccionada, es incorrecta.!</string>
+    <string name="message_error_not_empty_datetime">Error en la operación. Se necesita específicar la fecha y hora!</string>
+    <string name="calendar_icon_description">Permite seleccionar la fecha\n</string>
+    <string name="select_date_placeholder">yyyy-MM-dd</string>
+    <string name="clock_icon_description">Permite seleccionar la hora\n</string>
+    <string name="select_time_placeholder">HH:mm</string>
+    <string name="result_icon_description">Imagen para evidenciar el resultado\n</string>
+</resources>
