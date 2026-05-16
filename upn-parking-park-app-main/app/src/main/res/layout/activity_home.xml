@@ -51,21 +51,21 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="16dp"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="56dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/miReserva" >
+        app:layout_constraintTop_toBottomOf="@id/miReserva">
 
         <!-- 3a. TARJETA PARA MOSTRAR LOS DATOS DE LA RESERVA -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/booking_card"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:alpha="1"
             android:visibility="visible"
             app:cardBackgroundColor="@android:color/white"
             app:cardCornerRadius="12dp"
-            app:cardElevation="4dp"
-            android:alpha="1">
+            app:cardElevation="4dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -80,10 +80,10 @@
                     android:id="@+id/txt_booking_number"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:text="Reserva N°: 12345"
                     android:textColor="@color/black"
                     android:textSize="18sp"
-                    android:textStyle="bold"
-                    android:text="Reserva N°: 12345" />
+                    android:textStyle="bold" />
 
                 <View
                     android:layout_width="match_parent"
@@ -98,8 +98,8 @@
                     android:layout_height="wrap_content"
                     android:drawablePadding="8dp"
                     android:gravity="center_vertical"
-                    android:textColor="@color/black"
-                    android:text="Fecha: 25/10/2025" />
+                    android:text="Fecha: 25/10/2025"
+                    android:textColor="@color/black" />
 
                 <!-- Hora -->
                 <TextView
@@ -109,8 +109,8 @@
                     android:layout_marginTop="12dp"
                     android:drawablePadding="8dp"
                     android:gravity="center_vertical"
-                    android:textColor="@color/black"
-                    android:text="Hora: 14:30" />
+                    android:text="Hora: 14:30"
+                    android:textColor="@color/black" />
 
                 <!-- Placa -->
                 <TextView
@@ -120,8 +120,8 @@
                     android:layout_marginTop="12dp"
                     android:drawablePadding="8dp"
                     android:gravity="center_vertical"
-                    android:textColor="@color/black"
-                    android:text="Placa: ABC-123" />
+                    android:text="Placa: ABC-123"
+                    android:textColor="@color/black" />
 
                 <!-- Sede -->
                 <TextView
@@ -132,8 +132,8 @@
 
                     android:drawablePadding="8dp"
                     android:gravity="center_vertical"
-                    android:textColor="@color/black"
-                    android:text="Sede: UPN Comas" />
+                    android:text="Sede: UPN Comas"
+                    android:textColor="@color/black" />
 
                 <!-- Botón Ver QR -->
                 <com.google.android.material.button.MaterialButton
@@ -142,11 +142,11 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="24dp"
                     android:background="@drawable/btn_primary_gradient_cornerradius"
-                    app:backgroundTint="@null"
                     android:paddingVertical="12dp"
                     android:text="Ver detalle"
                     android:textAllCaps="false"
                     android:textColor="@android:color/white"
+                    app:backgroundTint="@null"
                     app:cornerRadius="8dp" />
 
             </LinearLayout>
@@ -168,7 +168,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:visibility="gone"/>
+            android:visibility="gone" />
 
     </FrameLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

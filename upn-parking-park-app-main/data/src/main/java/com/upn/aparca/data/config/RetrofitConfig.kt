@@ -14,7 +14,7 @@ import javax.inject.Singleton
 @InstallIn(SingletonComponent::class)
 class RetrofitConfig {
 
-    private val BASE_URL = "http://192.168.1.49:3000/upn/aparca/"
+    private val BASE_URL = "http://10.12.133.143:3000/upn/aparca/"
 
     @Singleton // Similar a @Bean, pero asegura que solo habrá una instancia (singleton).
     @Provides   // Similar a @Bean, indica que esta función "provee" una dependencia.

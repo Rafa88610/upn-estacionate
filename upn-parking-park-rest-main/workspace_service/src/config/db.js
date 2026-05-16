@@ -10,8 +10,9 @@ const PUERTO = 3000
 const conexion = mysql.createConnection(
     {
         host:"localhost",
-        database:"aparcaupn",
-        user:"root"
+        database:"estacionateupn",
+        user:"root",
+        password:"admin"
     }
 )
 
